@@ -21,7 +21,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-05',
+    id: 'gd-02',
     name: 'Tomato Powder Natural 50g',
     slug: 'tomato-powder-natural-50g',
     category: 'tomatoes',
@@ -32,7 +32,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-06',
+    id: 'gd-03',
     name: 'Tomato Powder Spiced 170g',
     slug: 'tomato-powder-spiced-170g',
     category: 'tomatoes',
@@ -43,9 +43,9 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-06b',
+    id: 'gd-04',
     name: 'Tomato Powder Spiced & Gravy 50g',
-    slug: 'tomato-powder-spiced-50g',
+    slug: 'tomato-powder-spiced-gravy-50g',
     category: 'tomatoes',
     price: 4800,
     availableSizes: 'AVAILABLE IN 50gms and 170gms',
@@ -54,9 +54,9 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-06b',
+    id: 'gd-05',
     name: 'Tomato Powder Natural & Gravy 50g',
-    slug: 'tomato-powder-natural-50g',
+    slug: 'tomato-powder-natural-gravy-50g',
     category: 'tomatoes',
     price: 4800,
     availableSizes: 'AVAILABLE IN 50gms and 170gms',
@@ -65,7 +65,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-07',
+    id: 'gd-06',
     name: 'Deli Tomato Flakes Natural 100g',
     slug: 'deli-tomato-flakes-natural-100g',
     category: 'tomatoes',
@@ -75,7 +75,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-09',
+    id: 'gd-07',
     name: 'Deli Tomato Flakes Spiced 100g',
     slug: 'deli-tomato-flakes-spiced-100g',
     category: 'tomatoes',
@@ -87,7 +87,7 @@ export const products = [
 
   // --- 2. CHILLIES ---
   {
-    id: 'gd-10',
+    id: 'gd-08',
     name: 'Hot Chilli Powder Natural 50g',
     slug: 'hot-chilli-powder-natural-50g',
     category: 'chillies',
@@ -99,7 +99,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-10b',
+    id: 'gd-09',
     name: 'Hot Chilli Powder Spiced 50g',
     slug: 'hot-chilli-powder-spiced-50g',
     category: 'chillies',
@@ -111,7 +111,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-11',
+    id: 'gd-10',
     name: 'Hot Chilli Powder Natural 170g',
     slug: 'hot-chilli-powder-natural-170g',
     category: 'chillies',
@@ -123,7 +123,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-12',
+    id: 'gd-11',
     name: 'Hot Chilli Powder Spiced 170g',
     slug: 'hot-chilli-powder-spiced-170g',
     category: 'chillies',
@@ -135,7 +135,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-13',
+    id: 'gd-12',
     name: 'Hot Chilli Flakes 60g',
     slug: 'hot-chilli-flakes-60g',
     category: 'chillies',
@@ -147,7 +147,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-14',
+    id: 'gd-13',
     name: 'Chilli Flakes 90g',
     slug: 'chilli-flakes-90g',
     category: 'chillies',
@@ -159,7 +159,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-15',
+    id: 'gd-14',
     name: 'Chilli Flakes 120g',
     slug: 'chilli-flakes-120g',
     category: 'chillies',
@@ -171,7 +171,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-16',
+    id: 'gd-15',
     name: 'Deli Kamulali Chilli Oil 60ml',
     slug: 'deli-kamulali-chilli-oil-60ml',
     category: 'chillies',
@@ -183,7 +183,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-17',
+    id: 'gd-16',
     name: 'Deli Kamulali Chilli Oil 100ml',
     slug: 'deli-kamulali-chilli-oil-100ml',
     category: 'chillies',
@@ -197,7 +197,7 @@ export const products = [
 
   // --- 3. SEASONINGS ---
   {
-    id: 'gd-19',
+    id: 'gd-17',
     name: 'Delish Seasoning 100g',
     slug: 'delish-seasoning-100g',
     category: 'seasonings',
@@ -207,7 +207,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-20',
+    id: 'gd-18',
     name: 'Deli Seasoned Chicken Chilli Flakes 100g',
     slug: 'deli-seasoned-chicken-chilli-flakes-100g',
     category: 'seasonings',
@@ -217,7 +217,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-21',
+    id: 'gd-19',
     name: 'Deli Seasoned Beef Chilli Flakes 100g',
     slug: 'deli-seasoned-beef-chilli-flakes-100g',
     category: 'seasonings',
@@ -227,7 +227,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-22',
+    id: 'gd-20',
     name: 'Deli Barbeque Spicy Seasoning 100g / 50g Display',
     slug: 'deli-barbeque-spicy-seasoning-display',
     category: 'seasonings',
@@ -238,7 +238,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-23',
+    id: 'gd-21',
     name: 'Deli Barbeque Seasoning Display',
     slug: 'deli-barbeque-seasoning-display',
     category: 'seasonings',
@@ -249,7 +249,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-24',
+    id: 'gd-22',
     name: 'Deli Lime Pepper Seasoning Display',
     slug: 'deli-lime-pepper-seasoning-display',
     category: 'seasonings',
@@ -260,7 +260,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-25',
+    id: 'gd-23',
     name: 'Deli Orange Pepper Seasoning Display',
     slug: 'deli-orange-pepper-seasoning-display',
     category: 'seasonings',
@@ -271,7 +271,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-26',
+    id: 'gd-24',
     name: 'Lemon Pepper Seasoning 200g',
     slug: 'lemon-pepper-200g',
     category: 'seasonings',
@@ -281,7 +281,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-27',
+    id: 'gd-25',
     name: 'Deli Fish Seasoning 100g',
     slug: 'deli-fish-seasoning-100g',
     category: 'seasonings',
@@ -293,7 +293,7 @@ export const products = [
 
   // --- 4. MCHUZI MIXES ---
   {
-    id: 'gd-28',
+    id: 'gd-26',
     name: 'Deli Mchuzi Mix Chicken Display',
     slug: 'deli-mchuzi-mix-chicken-display',
     category: 'mchuzi-mixes',
@@ -304,7 +304,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-29',
+    id: 'gd-27',
     name: 'Deli Mchuzi Mix Beef Display',
     slug: 'deli-mchuzi-mix-beef-display',
     category: 'mchuzi-mixes',
@@ -315,7 +315,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-30',
+    id: 'gd-28',
     name: 'Deli Mchuzi Mix Fish Display',
     slug: 'deli-mchuzi-mix-fish-display',
     category: 'mchuzi-mixes',
@@ -326,7 +326,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-31',
+    id: 'gd-29',
     name: 'Deli Mchuzi Mix Fish Array',
     slug: 'deli-mchuzi-mix-fish-array',
     category: 'mchuzi-mixes',
@@ -337,7 +337,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-32',
+    id: 'gd-30',
     name: 'Deli Mchuzi Mix Vegetable Display',
     slug: 'deli-mchuzi-mix-vegetable-display',
     category: 'mchuzi-mixes',
@@ -348,7 +348,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-33',
+    id: 'gd-31',
     name: 'Deli Mchuzi Mix Vegetable Array',
     slug: 'deli-mchuzi-mix-vegetable-array',
     category: 'mchuzi-mixes',
@@ -361,7 +361,7 @@ export const products = [
 
   // --- 5. POWDERS ---
   {
-    id: 'gd-34',
+    id: 'gd-32',
     name: 'Garlic Powder 100g',
     slug: 'garlic-powder-100g',
     category: 'powders',
@@ -371,7 +371,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-35',
+    id: 'gd-33',
     name: 'Ginger Powder 100g',
     slug: 'ginger-powder-100g',
     category: 'powders',
@@ -381,7 +381,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-36',
+    id: 'gd-34',
     name: 'Onion Powder 100g',
     slug: 'onion-powder-100g',
     category: 'powders',
@@ -391,7 +391,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-37',
+    id: 'gd-35',
     name: 'Black Pepper Powder 100g',
     slug: 'black-pepper-powder-100g',
     category: 'powders',
@@ -402,7 +402,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-38',
+    id: 'gd-36',
     name: 'Turmeric Powder 100g',
     slug: 'turmeric-powder-100g',
     category: 'powders',
@@ -412,7 +412,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-39',
+    id: 'gd-37',
     name: 'Cinnamon Powder 100g',
     slug: 'cinnamon-powder-100g',
     category: 'powders',
@@ -423,7 +423,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-40',
+    id: 'gd-38',
     name: 'Paprika Powder 100g',
     slug: 'paprika-powder-100g',
     category: 'powders',
@@ -434,7 +434,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-41',
+    id: 'gd-39',
     name: 'Cloves 90g',
     slug: 'cloves-90g',
     category: 'powders',
@@ -446,7 +446,7 @@ export const products = [
 
   // --- 6. FLAKES ---
   {
-    id: 'gd-42',
+    id: 'gd-40',
     name: 'Deli Onion Flakes 100g',
     slug: 'deli-onion-flakes-100g',
     category: 'flakes',
@@ -456,7 +456,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-43',
+    id: 'gd-41',
     name: 'Cinnamon Sticks 100g',
     slug: 'cinnamon-sticks-100g',
     category: 'flakes',
@@ -466,7 +466,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-44',
+    id: 'gd-42',
     name: 'Cinnamon Leaves 40g',
     slug: 'cinnamon-leaves-40g',
     category: 'flakes',
@@ -478,7 +478,7 @@ export const products = [
 
   // --- 7. PEPPERS & SALTS ---
   {
-    id: 'gd-45',
+    id: 'gd-43',
     name: 'Black Pepper Seeds 60g Grinder',
     slug: 'black-pepper-seeds-60g-grinder',
     category: 'peppers-salts',
@@ -488,7 +488,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-46',
+    id: 'gd-44',
     name: 'Deli Himalayan Pink Salt 120g Grinder',
     slug: 'deli-himalayan-pink-salt-120g-grinder',
     category: 'peppers-salts',
@@ -498,7 +498,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-47',
+    id: 'gd-45',
     name: 'Lake Salt Chilli Spiced 250g',
     slug: 'lake-salt-chilli-spiced-250g',
     category: 'peppers-salts',
@@ -509,7 +509,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-48',
+    id: 'gd-46',
     name: 'Lake Salt Chilli Natural 250g',
     slug: 'lake-salt-chilli-natural-250g',
     category: 'peppers-salts',
@@ -520,7 +520,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-49',
+    id: 'gd-47',
     name: 'Lake Salt Chilli Natural 340g',
     slug: 'lake-salt-chilli-natural-340g',
     category: 'peppers-salts',
@@ -533,7 +533,7 @@ export const products = [
 
   // --- 8. CURRIES & MASALAS ---
   {
-    id: 'gd-50',
+    id: 'gd-48',
     name: 'Curry Powder 320g',
     slug: 'curry-powder-320g',
     category: 'masalas',
@@ -544,7 +544,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-52',
+    id: 'gd-49',
     name: 'Curry Powder 130g',
     slug: 'curry-powder-130g',
     category: 'masalas',
@@ -555,7 +555,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-53',
+    id: 'gd-50',
     name: 'Chilli Gravy Curry Powder 130g',
     slug: 'chilli-gravy-curry-powder-130g',
     category: 'masalas',
@@ -567,7 +567,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-53b',
+    id: 'gd-51',
     name: 'Chilli Gravy Curry Powder 320g',
     slug: 'chilli-gravy-curry-powder-320g',
     category: 'masalas',
@@ -579,7 +579,7 @@ export const products = [
     isHot: true,
   },
   {
-    id: 'gd-54',
+    id: 'gd-52',
     name: 'Curry Powder Sachets 10g',
     slug: 'curry-powder-sachets-10g',
     category: 'masalas',
@@ -590,7 +590,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-55',
+    id: 'gd-53',
     name: 'Fish Masala 100g',
     slug: 'fish-masala-100g',
     category: 'masalas',
@@ -600,7 +600,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-56',
+    id: 'gd-54',
     name: 'Chicken Masala 100g',
     slug: 'chicken-masala-100g',
     category: 'masalas',
@@ -610,7 +610,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-57',
+    id: 'gd-55',
     name: 'Beef Masala 100g',
     slug: 'beef-masala-100g',
     category: 'masalas',
@@ -620,7 +620,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-58',
+    id: 'gd-56',
     name: 'Garam Masala 100g',
     slug: 'garam-masala-100g',
     category: 'masalas',
@@ -630,7 +630,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-59',
+    id: 'gd-57',
     name: 'Tea Masala 100g',
     slug: 'tea-masala-100g',
     category: 'masalas',
@@ -641,7 +641,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-60',
+    id: 'gd-58',
     name: 'Mixed Spices 100g',
     slug: 'mixed-spices-100g',
     category: 'masalas',
@@ -651,7 +651,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-61',
+    id: 'gd-59',
     name: 'Deli Bean Seasoning 100g',
     slug: 'deli-bean-seasoning-100g',
     category: 'masalas',
@@ -662,7 +662,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-62',
+    id: 'gd-60',
     name: 'Deli Bean Seasoning 50g',
     slug: 'deli-bean-seasoning-50g',
     category: 'masalas',
@@ -673,7 +673,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-63',
+    id: 'gd-61',
     name: 'Deli Chicken Luwombo Seasoning 100g',
     slug: 'deli-chicken-luwombo-seasoning-100g',
     category: 'masalas',
@@ -684,7 +684,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-64',
+    id: 'gd-62',
     name: 'Deli Chicken Luwombo Seasoning 50g',
     slug: 'deli-chicken-luwombo-seasoning-50g',
     category: 'masalas',
@@ -695,7 +695,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-65',
+    id: 'gd-63',
     name: 'Deli Pilau Masala 100g',
     slug: 'deli-pilau-masala-100g',
     category: 'masalas',
@@ -706,7 +706,7 @@ export const products = [
     isOrganic: true,
   },
    {
-    id: 'gd-66',
+    id: 'gd-64',
     name: 'Deli Pilau Masala 50g',
     slug: 'deli-pilau-masala-50g',
     category: 'masalas',
@@ -719,7 +719,7 @@ export const products = [
 
   // --- 9. SPECIALTY ---
   {
-    id: 'gd-67',
+    id: 'gd-65',
     name: 'Deli Soy Sauce Powder 100g',
     slug: 'deli-soy-sauce-powder-100g',
     category: 'specialty',
@@ -730,7 +730,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-68',
+    id: 'gd-66',
     name: 'Deli Soy Sauce Powder 50g',
     slug: 'deli-soy-sauce-powder-50g',
     category: 'specialty',
@@ -741,7 +741,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-69',
+    id: 'gd-67',
     name: 'Deli Umami Blend Cheese 100g',
     slug: 'deli-umami-blend-cheese-100g',
     category: 'specialty',
@@ -751,7 +751,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-70',
+    id: 'gd-68',
     name: 'Deli Umami Blend Original 100g',
     slug: 'deli-umami-blend-original-100g',
     category: 'specialty',
@@ -761,7 +761,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-71',
+    id: 'gd-69',
     name: 'Deli Libido Booster 40g',
     slug: 'deli-libido-booster-40g',
     category: 'specialty',
@@ -771,7 +771,7 @@ export const products = [
     isOrganic: true,
   },
   {
-    id: 'gd-72',
+    id: 'gd-70',
     name: 'Honey 450g',
     slug: 'honey-450g',
     category: 'specialty',

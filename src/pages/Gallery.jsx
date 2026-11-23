@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import VideoFrame from '../components/VideoFrame';
 import ImageLightboxModal from '../components/ImageLightboxModal';
-import { tradeShowGallery, octoberGrillWarsGallery } from '../data/eventMedia';
+import { tradeShowGallery, octoberGrillWarsGallery, novemberGrillWarsGallery } from '../data/eventMedia';
 
 export default function Gallery() {
   const [lightbox, setLightbox] = useState({
@@ -83,6 +83,89 @@ export default function Gallery() {
       {/* Press & Feature Articles Grid */}
       <div className="space-y-12">
         
+        {/* DEDICATED SECTION: November Grill Wars Highlights */}
+        <section 
+          id="november-grill-wars"
+          className="bg-gradient-to-br from-amber-500/10 via-deli-cream/60 to-red-500/10 border-2 border-deli-red/30 rounded-3xl p-6 md:p-10 shadow-md scroll-mt-24"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div className="flex items-center gap-3">
+              <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] bg-deli-red text-white px-3 py-1 rounded-full">
+                {novemberGrillWarsGallery.badge}
+              </span>
+              <span className="font-sans text-xs text-deli-charcoal/70 uppercase tracking-wider font-semibold">
+                {novemberGrillWarsGallery.location}
+              </span>
+            </div>
+            <span className="font-sans text-xs text-deli-red font-bold uppercase tracking-wider">
+              {novemberGrillWarsGallery.editionTag}
+            </span>
+          </div>
+
+          <h2 className="font-display text-3xl md:text-5xl uppercase text-deli-charcoal leading-snug mb-3">
+            {novemberGrillWarsGallery.sectionTitle}
+          </h2>
+
+          <p className="font-sans text-xs md:text-sm text-deli-charcoal/80 leading-relaxed uppercase tracking-wider mb-8 max-w-3xl">
+            {novemberGrillWarsGallery.description}
+          </p>
+
+          {/* Videos Grid - All 5 Video Reels */}
+          <div className="mb-6">
+            <h3 className="font-sans text-xs font-bold uppercase tracking-[0.15em] text-deli-botanical mb-6">
+              Official Event Video Reels
+            </h3>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {novemberGrillWarsGallery.videos.map((video) => (
+                <VideoFrame
+                  key={video.id}
+                  src={video.src}
+                  poster={video.poster}
+                  title={video.title}
+                  subtitle={video.subtitle}
+                  aspectRatio="aspect-[9/16]"
+                  maxHeightClass="max-h-[500px]"
+                  objectFit="object-contain"
+                />
+              ))}
+            </div>
+          </div>
+
+          {/* Social Links Callout */}
+          <div className="mt-8 pt-6 border-t border-deli-charcoal/10 flex flex-wrap items-center justify-between gap-4">
+            <p className="font-sans text-xs uppercase tracking-wider text-deli-charcoal/70">
+              Want more live grill footage and behind-the-scenes?
+            </p>
+            <div className="flex gap-4">
+              <a 
+                href={novemberGrillWarsGallery.socialLinks.tiktok}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-sans text-xs font-bold uppercase tracking-[0.15em] text-deli-red hover:underline"
+              >
+                Watch on TikTok
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a 
+                href={novemberGrillWarsGallery.socialLinks.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-sans text-xs font-bold uppercase tracking-[0.15em] text-deli-red hover:underline"
+              >
+                View on Instagram
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* DEDICATED SECTION: October Grill Wars Highlights */}
         <section 
           id="october-grill-wars"

@@ -10,10 +10,10 @@ export const heroVideoHighlights = [
   {
     id: "hero-vid-1",
     title: "Grill Wars",
-    count: "October Highlights",
-    video: "/assets/gallery/grill-wars/october/oct-video.mp4",
-    img: "/assets/gallery/grill-wars/october/oct-vid-thumb.png",
-    link: "/gallery#october-grill-wars",
+    count: "November Highlights",
+    video: "/category-videos/November-GrillWars/video2.mp4",
+    img: "/category-videos/November-GrillWars/video-thumb2.png",
+    link: "/gallery#november-grill-wars",
   },
   {
     id: "hero-vid-2",
@@ -149,18 +149,80 @@ export const octoberGrillWarsGallery = {
   },
 };
 
+// 5. Dedicated Gallery Section: November Grill Wars Highlights
+export const novemberGrillWarsGallery = {
+  sectionTitle: "November Grill Wars Highlights",
+  badge: "Featured Event • November 2026",
+  location: "Shisa Nyama Village • Bugolobi, Kampala",
+  editionTag: "Grill Wars Edition XII Recap",
+  description:
+    "The heat was on! Grill Wars Edition XII at Shisa Nyama Village delivered sizzling master cook-offs and unforgettable flavor battles. Relive all the action across our 5 official video reels showcasing the live grilling sessions, customer tasting reactions, and Green Deli's signature spice collection powering the flames.",
+  featuredVideo: {
+    src: "/category-videos/November-GrillWars/video2.mp4",
+    poster: "/category-videos/November-GrillWars/video-thumb2.png",
+    title: "November Grill Wars Feature Reel",
+    subtitle: "Edition XII Live Action, Sizzling Flames & Green Deli Spices",
+  },
+  videos: [
+    {
+      id: "nov-reel-1",
+      src: "/category-videos/November-GrillWars/video1.mp4",
+      poster: "/category-videos/November-GrillWars/video-thumb1.png",
+      title: "Grill Wars Action Reel 1",
+      subtitle: "Live Grilling & Sizzle",
+      badge: "Reel 1",
+    },
+    {
+      id: "nov-reel-2",
+      src: "/category-videos/November-GrillWars/video2.mp4",
+      poster: "/category-videos/November-GrillWars/video-thumb2.png",
+      title: "November Grill Wars Feature Reel",
+      subtitle: "Flames, Flavors & Master Chefs",
+      badge: "Feature Reel",
+    },
+    {
+      id: "nov-reel-3",
+      src: "/category-videos/November-GrillWars/video3.mp4",
+      poster: "/category-videos/November-GrillWars/video-thumb3.png",
+      title: "Flame & Flavor Showcase",
+      subtitle: "Spices Powering the Grill",
+      badge: "Reel 3",
+    },
+    {
+      id: "nov-reel-4",
+      src: "/category-videos/November-GrillWars/video4.mp4",
+      poster: "/category-videos/November-GrillWars/video-thumb4.png",
+      title: "Master Grilling Cook-off",
+      subtitle: "Behind the Smoke & Heat",
+      badge: "Reel 4",
+    },
+    {
+      id: "nov-reel-5",
+      src: "/category-videos/November-GrillWars/video5.mp4",
+      poster: "/category-videos/November-GrillWars/video-thumb5.png",
+      title: "Tasting & Crowd Reactions",
+      subtitle: "The Ultimate Green Deli Experience",
+      badge: "Reel 5",
+    },
+  ],
+  socialLinks: {
+    tiktok: "https://www.tiktok.com/@Greendeli256",
+    instagram: "https://www.instagram.com/greendelispices?igsi=MXhjZTlkNmZ3N3Y4ag==",
+  },
+};
+
+// 6. Home Page Feature for Grill Wars Edition XII
 export const grillWars12Feature = {
   featuredPhoto: {
     src: "/video-thumbs/grill-wars12-thumb.png",
     alt: "Grill Wars Edition XII - Mathew Nabwiso vs Eleanor Nabwiso at Shisa Nyama Village",
     title: "Mathew Nabwiso vs. Eleanor Nabwiso",
-    subtitle: "Sat, Nov 21 • 2:00 PM • Shisa Nyama Village",
+    subtitle: "Edition XII Battle • Shisa Nyama Village",
   },
   video: {
-    src: "/category-videos/grill-wars12-edition.mp4",
-    poster: "/video-thumbs/grill-wars12-video-poster.png",
-    title: "Grill Wars Edition XII Promo",
-    subtitle: "Marriage-Grill Wars • Shisa Nyama Village",
+    src: "/category-videos/November-GrillWars/video2.mp4",
+    poster: "/category-videos/November-GrillWars/video-thumb2.png",
+    title: "November Grill Wars Feature Reel",
+    subtitle: "Edition XII Live Action & Sizzling Flames",
   },
 };
-

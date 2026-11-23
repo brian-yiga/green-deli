@@ -61,7 +61,7 @@ export default function HomePage() {
         </div>
       </motion.section>
 
-      {/* 3. Sub-Hero Section: Grill Wars Edition XII */}
+      {/* 3. Sub-Hero Section: November Grill Wars Highlights */}
       <motion.section
         id="grill-wars-feature"
         initial={{ opacity: 0, y: 20 }}
@@ -74,16 +74,13 @@ export default function HomePage() {
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto">
             <span className="inline-block bg-deli-red/10 text-deli-red text-xs font-semibold uppercase tracking-wider px-3.5 py-1 rounded-full mb-3 border border-deli-red/20">
-              Upcoming Event • Grill Wars Edition XII
+              Event Highlights • November Grill Wars
             </span>
             <h2 className="text-2xl md:text-4xl font-bold text-gray-900 tracking-tight mb-3">
-              Grill Wars Edition XII: Mathew vs. Eleanor Nabwiso!
+              Flavors on Fire: November Grill Wars Highlights!
             </h2>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-              Catch Grill Wars Edition XII on Saturday, November 21st from 2:00
-              PM at Shisa Nyama Village, followed by the 50th Birthday Party for
-              a Macosian. Bring the heat with Green Deli spices and watch who
-              rules the grill!
+              Catch the sizzling highlights from Grill Wars Edition XII at Shisa Nyama Village! Green Deli artisanal spices brought the ultimate heat to the battle. Watch the featured highlight reel below and explore the complete event recap in our gallery.
             </p>
           </div>
 
@@ -107,7 +104,7 @@ export default function HomePage() {
               <div className="relative p-5 text-white z-10 flex items-end justify-between gap-3">
                 <div>
                   <span className="text-[10px] uppercase tracking-widest text-deli-gold font-bold block mb-1">
-                    Edition XII Poster
+                    Edition XII Highlights
                   </span>
                   <h3 className="font-bold text-lg leading-snug">
                     {grillWars12Feature.featuredPhoto.title}
@@ -147,10 +144,10 @@ export default function HomePage() {
           {/* CTAs: Gallery & Social Media */}
           <div className="flex flex-col sm:flex-row gap-3 justify-center items-center pt-2">
             <Link
-              to="/gallery"
+              to="/gallery#november-grill-wars"
               className="inline-flex items-center justify-center px-6 py-3 bg-deli-red text-white font-medium rounded-lg shadow hover:bg-deli-red/90 transition-colors text-sm text-center"
             >
-              Explore Event Gallery →
+              Explore All →
             </Link>
             <a
               href="https://www.tiktok.com/@Greendeli256"
