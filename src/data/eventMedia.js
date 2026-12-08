@@ -152,7 +152,7 @@ export const octoberGrillWarsGallery = {
 // 5. Dedicated Gallery Section: November Grill Wars Highlights
 export const novemberGrillWarsGallery = {
   sectionTitle: "November Grill Wars Highlights",
-  badge: "Featured Event • November 2026",
+  badge: "Featured Event",
   location: "Shisa Nyama Village • Bugolobi, Kampala",
   editionTag: "Grill Wars Edition XII Recap",
   description:
@@ -168,7 +168,7 @@ export const novemberGrillWarsGallery = {
       id: "nov-reel-1",
       src: "/category-videos/November-GrillWars/video1.mp4",
       poster: "/category-videos/November-GrillWars/video-thumb1.png",
-      title: "Grill Wars Action Reel 1",
+      title: "Grill Wars Action",
       subtitle: "Live Grilling & Sizzle",
       badge: "Reel 1",
     },
@@ -176,7 +176,7 @@ export const novemberGrillWarsGallery = {
       id: "nov-reel-2",
       src: "/category-videos/November-GrillWars/video2.mp4",
       poster: "/category-videos/November-GrillWars/video-thumb2.png",
-      title: "November Grill Wars Feature Reel",
+      title: "November Grill Wars Feature",
       subtitle: "Flames, Flavors & Master Chefs",
       badge: "Feature Reel",
     },
@@ -225,4 +225,56 @@ export const grillWars12Feature = {
     title: "November Grill Wars Feature Reel",
     subtitle: "Edition XII Live Action & Sizzling Flames",
   },
+};
+
+export const flavaMeatsVibesFeature = {
+  badge: "Official Spice Sponsor • Dec 13th",
+  title: "Flava! Meats! Vibes!: Journey Through Flavourland!",
+  subtitle:
+    "Saturday, Dec 13th (11 AM – 8 PM) at Kampala Rugby Grounds. All-you-can-eat cuts from 10 pitmasters, Green Deli spice-marinated meats, live music, and family fun.",
+  ticketUrl: "https://www.quicket.com/FLAVAMEATSVIBES",
+  qrCode: {
+    src: "/assets/events/flava-meat5.jpeg",
+    alt: "Flava. Meats. Vibes Quicket advance ticket QR code",
+    title: "Book Advance Tickets",
+    subtitle: "Advance Tickets Only • via Quicket",
+  },
+  video: {
+    src: "/category-videos/flava-meats-vid.mp4",
+    poster: "/video-thumbs/flava-thumb.png",
+    title: "Green Deli Marinade & Grill Prep",
+    subtitle: "Paprika, Dry Soy Sauce, Garlic, Ginger, Onion & Black Pepper",
+  },
+  flyers: [
+    {
+      src: "/assets/events/flava-meat1.jpeg",
+      alt: "Flava. Meats. Vibes — Green Deli Official Spice Sponsor, Dec 13th at Kampala Rugby Grounds",
+      title: "Official Spice Sponsor Flyer",
+      subtitle: "Dec 13th • 11 AM – 8 PM • Kampala Rugby Grounds",
+    },
+    {
+      src: "/assets/events/flava-meat2.jpeg",
+      alt: "Flava. Meats. Vibes All You Can Eat Pork, Beef, Goat, Chicken and Sides",
+      title: "All You Can Eat Grill",
+      subtitle: "Pork, Beef, Goat, Chicken & Sides (11 AM – 8 PM)",
+    },
+    {
+      src: "/assets/events/flava-meat3.jpeg",
+      alt: "Flava. Meats. Vibes Music and Entertainment with Almost Famous DJs and Cajon Music House",
+      title: "Music & Entertainment",
+      subtitle: "Almost Famous DJs, Cajon Music House & Live Acts",
+    },
+    {
+      src: "/assets/events/flava-meat4.jpeg",
+      alt: "Flava. Meats. Vibes Games and Family Fun — Kids 10 and Below Free Entry",
+      title: "Games & Family Fun",
+      subtitle: "Kids 10 & Below Free Entry • Bouncing Castles & Chaperones",
+    },
+    {
+      src: "/assets/events/flava-meat5.jpeg",
+      alt: "Flava. Meats. Vibes Advance Tickets QR Code on Quicket",
+      title: "Advance Tickets QR Code",
+      subtitle: "Book Now on Quicket",
+    },
+  ],
 };
