@@ -9,11 +9,11 @@
 export const heroVideoHighlights = [
   {
     id: "hero-vid-1",
-    title: "Grill Wars",
-    count: "November Highlights",
-    video: "/category-videos/November-GrillWars/video2.mp4",
-    img: "/category-videos/November-GrillWars/video-thumb2.png",
-    link: "/gallery#november-grill-wars",
+    title: "Flava Meats",
+    count: "Flava Meats Highlights",
+    video: "/category-videos/flava-meats-vid1.mp4",
+    img: "/video-thumbs/flava-thumb.png",
+    link: "/gallery#flava-meats-vibes",
   },
   {
     id: "hero-vid-2",
@@ -211,7 +211,94 @@ export const novemberGrillWarsGallery = {
   },
 };
 
-// 6. Home Page Feature for Grill Wars Edition XII
+// 6. Dedicated Gallery Section: Flava. Meats. Vibes! Highlights
+export const flavaMeatsGallery = {
+  sectionTitle: "Flava. Meats. Vibes! Highlights",
+  badge: "Official Spice Sponsor • Dec 13, 2026",
+  location: "Kampala Rugby Grounds • Kampala",
+  editionTag: "Journey Through Flavourland Recap",
+  description:
+    "Green Deli Spices proudly powered the flames as the Official Spice Sponsor at Flava! Meats! Vibes! on December 13th at the Kampala Rugby Grounds. From 10 pitmasters grilling spice-marinated cuts to live music, DJs, and family fun, relive the sights and sizzle across our official event videos and gallery flyers below.",
+  videos: [
+    {
+      id: "flava-reel-1",
+      src: "/category-videos/flava-meats-vid1.mp4",
+      poster: "/video-thumbs/flava-thumb2.png",
+      title: "Green Deli Marinade & Grill Prep",
+      subtitle: "Paprika, Dry Soy Sauce, Garlic, Ginger, Onion & Black Pepper",
+      badge: "Reel 1",
+    },
+    {
+      id: "flava-reel-2",
+      src: "/category-videos/flava-meats-vid2.mp4",
+      poster: "/video-thumbs/flava-thumb1.png",
+      title: "Flava. Meats. Vibes Live Highlights",
+      subtitle: "Sizzling Cuts, Flames & Pitmaster Action",
+      badge: "Reel 2",
+    },
+    {
+      id: "flava-reel-3",
+      src: "/category-videos/flava-meats-vid.mp4",
+      poster: "/video-thumbs/flava-thumb.png",
+      title: "Journey Through Flavourland",
+      subtitle: "Kampala Rugby Grounds • Official Spice Sponsor",
+      badge: "Reel 3",
+    },
+  ],
+  photos: [
+    {
+      id: "flava-photo-1",
+      src: "/assets/events/flava-meat1.jpeg",
+      alt: "Flava. Meats. Vibes — Green Deli Official Spice Sponsor, Dec 13th at Kampala Rugby Grounds",
+    },
+    {
+      id: "flava-photo-2",
+      src: "/assets/events/flava-meat2.jpeg",
+      alt: "Flava. Meats. Vibes All You Can Eat Pork, Beef, Goat, Chicken and Sides",
+    },
+    {
+      id: "flava-photo-3",
+      src: "/assets/events/flava-meat3.jpeg",
+      alt: "Flava. Meats. Vibes Music and Entertainment with Almost Famous DJs and Cajon Music House",
+    },
+    {
+      id: "flava-photo-4",
+      src: "/assets/events/flava-meat4.jpeg",
+      alt: "Flava. Meats. Vibes Games and Family Fun — Kids 10 and Below Free Entry",
+    },
+    {
+      id: "flava-photo-5",
+      src: "/assets/events/flava-meat5.jpeg",
+      alt: "Flava. Meats. Vibes Official Event Booking Poster",
+    },
+  ],
+  socialLinks: {
+    tiktok: "https://www.tiktok.com/@Greendeli256",
+    instagram: "https://www.instagram.com/greendelispices?igsi=MXhjZTlkNmZ3N3Y4ag==",
+  },
+};
+
+// 7. Home Page Feature for Upcoming Event: Grill Wars Edition XIII (Dec 19th)
+export const grillWars13Feature = {
+  badge: "Upcoming Event • Tomorrow, Saturday Dec 19th",
+  title: "Grill Wars Edition XIII: Kasuku vs. Nalongo Lewis!",
+  subtitle:
+    "Catch Nile Special Stout Presents Grill Wars Edition XIII tomorrow, Saturday, December 19th from 2:00 PM at Shisa Nyama Village. Proudly sponsored by Green Deli Spices — come marinate like a pro and watch who rules the grill!",
+  featuredPhoto: {
+    src: "/assets/events/kasuku.jpeg",
+    alt: "Grill Wars Edition XIII - Kasuku vs Nalongo Lewis on Saturday December 19th at Shisa Nyama Village",
+    title: "Kasuku vs. Nalongo Lewis",
+    subtitle: "Sat, Dec 19th • 2:00 PM • Shisa Nyama Village",
+  },
+  video: {
+    src: "/category-videos/kasuku-vid.mp4",
+    poster: "/video-thumbs/kasuku-event.png",
+    title: "Grill Wars Edition XIII Preview",
+    subtitle: "Kasuku vs. Nalongo Lewis • Shisa Nyama Village",
+  },
+};
+
+// 8. Home Page Feature for Grill Wars Edition XII (Archived Reference)
 export const grillWars12Feature = {
   featuredPhoto: {
     src: "/video-thumbs/grill-wars12-thumb.png",
@@ -228,11 +315,11 @@ export const grillWars12Feature = {
 };
 
 export const flavaMeatsVibesFeature = {
-  badge: "Official Spice Sponsor • Dec 13th",
+  badge: "Proudly Sponsored by Green Deli as the Official Spice Sponsor • Dec 13th",
   title: "Flava! Meats! Vibes!: Journey Through Flavourland!",
   subtitle:
     "Saturday, Dec 13th (11 AM – 8 PM) at Kampala Rugby Grounds. All-you-can-eat cuts from 10 pitmasters, Green Deli spice-marinated meats, live music, and family fun.",
-  ticketUrl: "https://www.quicket.com/FLAVAMEATSVIBES",
+  ticketUrl: "https://www.quicket.co.ug/events/400286-flava-meats-vibes/",
   qrCode: {
     src: "/assets/events/flava-meat5.jpeg",
     alt: "Flava. Meats. Vibes Quicket advance ticket QR code",
@@ -240,7 +327,7 @@ export const flavaMeatsVibesFeature = {
     subtitle: "Advance Tickets Only • via Quicket",
   },
   video: {
-    src: "/category-videos/flava-meats-vid.mp4",
+    src: "/category-videos/flava-meats-vid1.mp4",
     poster: "/video-thumbs/flava-thumb.png",
     title: "Green Deli Marinade & Grill Prep",
     subtitle: "Paprika, Dry Soy Sauce, Garlic, Ginger, Onion & Black Pepper",
